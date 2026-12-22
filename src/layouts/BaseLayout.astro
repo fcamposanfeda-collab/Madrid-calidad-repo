@@ -81,6 +81,12 @@ const fontHref =
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
+    <script
+      is:inline
+      defer
+      src="https://cloud.umami.is/script.js"
+      data-website-id={site.umamiWebsiteId}
+      data-domains="madridcalidad.es"></script>
     <slot name="head" />
     <SeoSchema />
     <title>{title}</title>

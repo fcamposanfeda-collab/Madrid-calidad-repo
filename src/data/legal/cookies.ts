@@ -37,6 +37,7 @@ export const cookiesDocument: LegalDocument = {
             'Permiten cuantificar el número de usuarios y analizar la utilización que hacen los usuarios del sitio web, con la finalidad de mejorar los servicios ofrecidos.',
             'Este sitio puede utilizar herramientas de análisis proporcionadas por Google LLC, a través de Google Analytics.',
             'Estas cookies solo se instalarán si el usuario presta su consentimiento expreso.',
+            'Además, el sitio utiliza Umami para contar visitas de forma agregada. Esta herramienta no instala cookies en el dispositivo del usuario.',
             'La información recogida puede implicar transferencias internacionales de datos a Estados Unidos, con las garantías adecuadas conforme al RGPD.',
           ],
         },
