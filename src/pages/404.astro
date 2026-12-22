@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from '../components/ui/Button.astro';
+import { contact } from '../data/contact';
+
+const title = 'Página no encontrada | Madrid Calidad Constructiva';
+const description = 'La página que buscas no existe o ha cambiado de dirección.';
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="not-found section">
+    <div class="container not-found__inner">
+      <h1>No encontramos esta página</h1>
+      <p>
+        Puede que la dirección haya cambiado o tenga un error. Vuelve al inicio o llámanos al{' '}
+        <a href={`tel:${contact.phone.replace(/\s/g, '')}`}>{contact.phoneDisplay}</a>.
+      </p>
+      <div class="not-found__actions">
+        <Button href="/" variant="primary">Ir al inicio</Button>
+        <Button href="/servicios" variant="outline">Ver servicios</Button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .not-found__inner {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 40rem;
+    padding-block: 3rem;
+  }
+
+  .not-found__inner h1,
+  .not-found__inner p {
+    margin: 0;
+  }
+
+  .not-found__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+</style>

@@ -13,6 +13,13 @@ image: 'https://images.pexels.com/photos/35345771/pexels-photo-35345771.jpeg?aut
 
 Además de las subvenciones directas, los propietarios en Madrid pueden beneficiarse de la **deducción en el IRPF** por obras de mejora de la eficiencia energética de la vivienda habitual. Es un incentivo fiscal que reduce la cuota anual de la renta durante varios ejercicios.
 
+## ¿Hasta cuándo se puede aplicar?
+
+- **Viviendas:** obras realizadas hasta el **31 de diciembre de 2026**, con el certificado de eficiencia energética expedido antes del 1 de enero de 2027.
+- **Edificios de uso predominantemente residencial:** obras realizadas hasta el **31 de diciembre de 2027**, con el certificado expedido antes del 1 de enero de 2028.
+
+Son los plazos que publica la [Agencia Tributaria](https://www3.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html). Confirma tu caso con tu asesor fiscal.
+
 ## ¿Qué obras pueden deducirse?
 
 Las actuaciones incluidas suelen ser:
@@ -34,7 +41,7 @@ Cada actuación tiene un **porcentaje de deducción** y un **límite de base de 
 
 ## ¿Es compatible con subvenciones?
 
-En la mayoría de supuestos, **sí**. Las ayudas públicas (Next Generation, programas autonómicos) y la deducción IRPF pueden acumularse, siempre dentro de los límites legales. La base de deducción puede verse reducida por el importe de las subvenciones recibidas, según la normativa aplicable.
+En la mayoría de supuestos, **sí**. Las ayudas públicas y la deducción IRPF pueden acumularse, siempre dentro de los límites legales. La base de deducción puede verse reducida por el importe de las subvenciones recibidas, según la normativa aplicable.
 
 Para comunidades de propietarios, la deducción se aplica en la declaración individual de cada propietario según su cuota de participación.
 

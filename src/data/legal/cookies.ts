@@ -37,6 +37,7 @@ export const cookiesDocument: LegalDocument = {
             'Permiten cuantificar el número de usuarios y analizar la utilización que hacen los usuarios del sitio web, con la finalidad de mejorar los servicios ofrecidos.',
             'Este sitio puede utilizar herramientas de análisis proporcionadas por Google LLC, a través de Google Analytics.',
             'Estas cookies solo se instalarán si el usuario presta su consentimiento expreso.',
+            'Además, el sitio utiliza Umami para contar visitas de forma agregada. Esta herramienta no instala cookies en el dispositivo del usuario.',
             'La información recogida puede implicar transferencias internacionales de datos a Estados Unidos, con las garantías adecuadas conforme al RGPD.',
           ],
         },
@@ -80,7 +81,7 @@ export const cookiesDocument: LegalDocument = {
     {
       title: '6. Actualización de la Política de Cookies',
       paragraphs: [
-        'MADRID CALIDAD COSNTRUCTIVA SL podrá modificar la presente Política de Cookies en función de exigencias legislativas o con la finalidad de adaptarla a nuevas instrucciones de la Agencia Española de Protección de Datos.',
+        'MADRID CALIDAD CONSTRUCTIVA SL podrá modificar la presente Política de Cookies en función de exigencias legislativas o con la finalidad de adaptarla a nuevas instrucciones de la Agencia Española de Protección de Datos.',
         'Se recomienda revisar esta política periódicamente.',
       ],
     },

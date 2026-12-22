@@ -1,7 +1,8 @@
 ---
 title: 'Ayudas rehabilitación energética Madrid 2026'
-description: 'Resumen de ayudas y subvenciones para rehabilitación energética de edificios en Madrid en 2026: Next Generation, deducciones y cómo solicitarlas.'
+description: 'Resumen de ayudas y subvenciones para rehabilitación energética de edificios en Madrid en 2026: qué ha cerrado, qué deducciones siguen y cómo prepararse.'
 pubDate: 2026-06-12
+updatedDate: 2026-12-22
 category: 'Subvenciones'
 serviceSlug: subvenciones-rehabilitacion-madrid
 relatedSlugs:
@@ -10,7 +11,9 @@ relatedSlugs:
 image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80'
 ---
 
-Las **ayudas para rehabilitación energética en Madrid** pueden reducir de forma muy notable el coste de una obra en comunidades de propietarios y en viviendas unifamiliares. En 2026 siguen vigentes programas europeos, estatales y autonómicos orientados a mejorar la eficiencia del parque edificado.
+Las **ayudas para rehabilitación energética en Madrid** pueden reducir de forma muy notable el coste de una obra en comunidades de propietarios y en viviendas unifamiliares. Conviene saber cuáles siguen abiertas antes de contar con ellas.
+
+> **Situación a diciembre de 2026:** en la Comunidad de Madrid ha terminado el plazo de solicitud de las ayudas europeas (Next Generation) para rehabilitar edificios y viviendas. Siguen disponibles las deducciones en el IRPF, con fecha límite, y las nuevas ayudas dependen de las convocatorias que se publiquen.
 
 ## Tipos de ayudas disponibles
 
@@ -24,7 +27,7 @@ Incluyen actuaciones como aislamiento, sustitución de ventanas, mejora de insta
 
 ### Deducciones en el IRPF
 
-En determinadas obras de mejora energética, los propietarios pueden beneficiarse de **deducciones fiscales** compatibles, en muchos casos, con subvenciones directas.
+En determinadas obras de mejora energética, los propietarios pueden beneficiarse de **deducciones fiscales**. En viviendas cuentan las obras realizadas hasta el **31 de diciembre de 2026**; en edificios de uso residencial, hasta el **31 de diciembre de 2027**. Más detalles en la [guía de la deducción en el IRPF](/articulos/deduccion-irpf-rehabilitacion-energetica).
 
 ## ¿Quién puede solicitarlas?
 

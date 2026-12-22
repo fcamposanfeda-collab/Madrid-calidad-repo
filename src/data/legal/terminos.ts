@@ -14,7 +14,7 @@ export const terminosDocument: LegalDocument = {
     {
       title: '1. Objeto',
       paragraphs: [
-        'Los presentes Términos y Condiciones regulan el acceso y uso del sitio web madridcalidad.es, titularidad de MADRID CALIDAD COSNTRUCTIVA SL, empresa dedicada a la prestación de servicios de construcción, reformas, rehabilitación y gestión de obras.',
+        'Los presentes Términos y Condiciones regulan el acceso y uso del sitio web madridcalidad.es, titularidad de MADRID CALIDAD CONSTRUCTIVA SL, empresa dedicada a la prestación de servicios de construcción, reformas, rehabilitación y gestión de obras.',
         'El acceso al sitio web atribuye la condición de usuario e implica la aceptación plena y sin reservas de las presentes condiciones.',
       ],
     },
@@ -46,7 +46,7 @@ export const terminosDocument: LegalDocument = {
     {
       title: '4. Propiedad intelectual e industrial',
       paragraphs: [
-        'Todos los contenidos del sitio web (textos, imágenes, diseños, logotipos, estructura, código fuente y demás elementos) son titularidad de MADRID CALIDAD COSNTRUCTIVA SL o dispone de los derechos necesarios para su uso.',
+        'Todos los contenidos del sitio web (textos, imágenes, diseños, logotipos, estructura, código fuente y demás elementos) son titularidad de MADRID CALIDAD CONSTRUCTIVA SL o dispone de los derechos necesarios para su uso.',
         'Queda prohibida su reproducción, distribución o modificación sin autorización expresa.',
       ],
     },
