@@ -10,6 +10,8 @@ const { formId = 'contact' } = Astro.props;
 const { endpoint: formEndpoint, contactAccessKey, isWeb3Forms, isFormSubmit } = formConfig;
 const nameId = `${formId}-nombre`;
 const emailId = `${formId}-email`;
+const phoneId = `${formId}-telefono`;
+const privacyId = `${formId}-privacidad`;
 const messageId = `${formId}-mensaje`;
 const statusId = `${formId}-status`;
 const honeypotId = `${formId}-company`;
@@ -72,6 +74,17 @@ const honeypotId = `${formId}-company`;
   </div>
 
   <div class="contact-form__field">
+    <label class="contact-form__label" for={phoneId}>Teléfono</label>
+    <input
+      class="contact-form__input"
+      type="tel"
+      id={phoneId}
+      name="telefono"
+      autocomplete="tel"
+    />
+  </div>
+
+  <div class="contact-form__field">
     <label class="contact-form__label" for={messageId}>
       Mensaje<span class="contact-form__required" aria-hidden="true">*</span>
     </label>
@@ -84,6 +97,14 @@ const honeypotId = `${formId}-company`;
       aria-required="true"
     ></textarea>
   </div>
+
+  <label class="contact-form__privacy" for={privacyId}>
+    <input type="checkbox" id={privacyId} name="privacidad" value="si" required />
+    <span>
+      He leído y acepto la{' '}
+      <a href="/politica-de-privacidad" target="_blank" rel="noopener">política de privacidad</a>
+    </span>
+  </label>
 
   <p class="contact-form__status" id={statusId} role="status" aria-live="polite" hidden data-form-status></p>
 
@@ -145,6 +166,26 @@ const honeypotId = `${formId}-company`;
     min-height: 8rem;
   }
 
+  .contact-form__privacy {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+    cursor: pointer;
+  }
+
+  .contact-form__privacy a {
+    color: var(--color-primary);
+    font-weight: 500;
+    text-decoration: underline;
+  }
+
+  .contact-form__privacy input {
+    margin-top: 0.2rem;
+    flex-shrink: 0;
+  }
+
   .contact-form__status {
     margin: 0;
     font-size: 0.9375rem;
@@ -183,6 +224,17 @@ const honeypotId = `${formId}-company`;
       form.addEventListener('submit', async (event) => {
         event.preventDefault();
 
+        const honeypot = form.querySelector('input[name="company"]');
+        if (honeypot instanceof HTMLInputElement && honeypot.value.trim()) return;
+
+        const privacy = form.querySelector('input[name="privacidad"]');
+        if (privacy instanceof HTMLInputElement && !privacy.checked) {
+          showStatus(form, 'Debes aceptar la política de privacidad.', 'error');
+          return;
+        }
+
+        if (!form.reportValidity()) return;
+
         if (form.dataset.formConfigured !== 'true') {
           showStatus(
             form,
@@ -193,11 +245,6 @@ const honeypotId = `${formId}-company`;
         }
 
         const endpoint = form.dataset.formEndpoint ?? '';
-        const honeypot = form.querySelector('input[name="company"]');
-        if (honeypot instanceof HTMLInputElement && honeypot.value.trim()) {
-          return;
-        }
-
         const submitButton = form.querySelector('button[type="submit"]');
         if (submitButton instanceof HTMLButtonElement) {
           submitButton.disabled = true;

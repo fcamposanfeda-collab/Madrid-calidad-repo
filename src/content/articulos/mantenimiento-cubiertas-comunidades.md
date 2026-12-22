@@ -57,7 +57,7 @@ En estos casos conviene un diagnóstico técnico y valorar [impermeabilización]
 | Reparación de pequeñas grietas | Aislamiento térmico y mejora energética |
 | Coste bajo, anual | Inversión mayor, con posible acceso a ayudas |
 
-Cuando la cubierta entra en un plan de rehabilitación energética del edificio, es habitual combinar **estanqueidad + aislamiento** para acceder a subvenciones Next Generation.
+Cuando la cubierta entra en un plan de rehabilitación energética del edificio, es habitual combinar **estanqueidad + aislamiento** para optar a ayudas y deducciones por mejora energética.
 
 ## Trabajos en altura sin molestias
 

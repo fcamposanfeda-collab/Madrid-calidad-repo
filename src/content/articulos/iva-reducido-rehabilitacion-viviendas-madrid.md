@@ -35,7 +35,7 @@ Rehabilitación de fachada con [SATE](/servicios/sate-madrid), impermeabilizaci�
 
 ## Rehabilitación energética y ayudas
 
-El IVA reducido **no sustituye** a las [ayudas para rehabilitación energética](/ayudas-y-subvenciones) ni a los fondos [Next Generation](/servicios/subvenciones-rehabilitacion-madrid). Son conceptos distintos: el tipo de IVA afecta a la factura; las subvenciones reducen el coste neto de la inversión si la actuación es subvencionable.
+El IVA reducido **no sustituye** a las [ayudas para rehabilitación energética](/ayudas-y-subvenciones) ni a las [subvenciones públicas](/servicios/subvenciones-rehabilitacion-madrid). Son conceptos distintos: el tipo de IVA afecta a la factura; las subvenciones reducen el coste neto de la inversión si la actuación es subvencionable.
 
 En proyectos de [rehabilitación energética integral](/servicios/rehabilitacion-energetica-madrid) conviene planificar fiscalidad y ayudas desde la fase de proyecto.
 

@@ -302,22 +302,22 @@ export const serviceLandings: ServiceLanding[] = [
     navLabel: 'Subvenciones',
     title: 'Subvenciones rehabilitación Madrid | Madrid Calidad Constructiva',
     description:
-      'Gestión de subvenciones para rehabilitación energética en Madrid. Next Generation, ayudas autonómicas y tramitación completa.',
+      'Gestión de subvenciones para rehabilitación energética en Madrid. Ayudas públicas, deducciones y tramitación completa.',
     h1: 'Subvenciones para rehabilitación en Madrid',
     subtitle: 'Te ayudamos a identificar, solicitar y justificar ayudas públicas para tu edificio.',
     intro:
       'Acceder a subvenciones puede reducir de forma muy significativa el coste de una rehabilitación energética. En Madrid Calidad Constructiva gestionamos la tramitación ante administraciones, preparamos la documentación técnica y coordinamos plazos para que la obra cumpla los requisitos de cada convocatoria.',
     benefits: [
-      { title: 'Convocatorias vigentes', description: 'Información actualizada sobre ayudas europeas, estatales y autonómicas.' },
+      { title: 'Convocatorias vigentes', description: 'Te decimos qué ayudas estatales, autonómicas y municipales están abiertas.' },
       { title: 'Tramitación completa', description: 'Solicitud, justificación y seguimiento administrativo.' },
       { title: 'Proyecto técnico', description: 'Coordinación con técnicos colegiados cuando la ayuda lo exige.' },
       { title: 'Financiación', description: 'Opciones para complementar el importe no cubierto por subvención.' },
     ],
     sections: [
       {
-        title: 'Next Generation y rehabilitación de edificios',
+        title: 'Ayudas para rehabilitar edificios',
         paragraphs: [
-          'Los fondos europeos han impulsado programas de rehabilitación a nivel de edificio con intensidades de ayuda elevadas según el ahorro energético alcanzado. Te explicamos requisitos, plazos y documentación en una reunión sin compromiso.',
+          'El plazo para pedir las ayudas europeas Next Generation ha terminado en la Comunidad de Madrid. Las nuevas ayudas dependen de las convocatorias que se publiquen, y la deducción en el IRPF para edificios residenciales cubre obras hasta el 31 de diciembre de 2027. Te explicamos requisitos, plazos y documentación en una reunión sin compromiso.',
         ],
       },
     ],

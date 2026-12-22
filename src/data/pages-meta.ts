@@ -12,7 +12,7 @@ export const pagesMeta = {
   '/articulos': {
     title: 'Blog de rehabilitación y reformas en Madrid | Madrid Calidad Constructiva',
     description:
-      'Guías prácticas sobre rehabilitación energética, SATE, subvenciones Next Generation, reformas integrales, fachadas y cubiertas en Madrid. Consejos de expertos.',
+      'Guías prácticas sobre rehabilitación energética, SATE, subvenciones, reformas integrales, fachadas y cubiertas en Madrid. Consejos de expertos.',
   },
   '/contacto': {
     title: 'Contacto Madrid Calidad Constructiva | Madrid Calidad Constructiva',
@@ -27,7 +27,7 @@ export const pagesMeta = {
   '/ayudas-y-subvenciones': {
     title: 'Ayudas y subvenciones rehabilitación Madrid | Madrid Calidad Constructiva',
     description:
-      'Ayudas Next Generation y subvenciones para rehabilitación energética de edificios en Madrid.',
+      'Ayudas, subvenciones y deducciones para rehabilitación energética de edificios en Madrid.',
   },
   '/comunidades-de-propietarios': {
     title: 'Rehabilitación comunidades de propietarios Madrid | Madrid Calidad Constructiva',

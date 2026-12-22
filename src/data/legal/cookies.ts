@@ -80,7 +80,7 @@ export const cookiesDocument: LegalDocument = {
     {
       title: '6. Actualización de la Política de Cookies',
       paragraphs: [
-        'MADRID CALIDAD COSNTRUCTIVA SL podrá modificar la presente Política de Cookies en función de exigencias legislativas o con la finalidad de adaptarla a nuevas instrucciones de la Agencia Española de Protección de Datos.',
+        'MADRID CALIDAD CONSTRUCTIVA SL podrá modificar la presente Política de Cookies en función de exigencias legislativas o con la finalidad de adaptarla a nuevas instrucciones de la Agencia Española de Protección de Datos.',
         'Se recomienda revisar esta política periódicamente.',
       ],
     },

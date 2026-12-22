@@ -31,7 +31,7 @@ Edificios de los años sesenta y setenta en Madrid suelen requerir:
 
 ### Gestión de ayudas
 
-Las subvenciones **no reducen el presupuesto de obra**, pero sí el desembolso final del propietario. Una rehabilitación de 200.000 € en un edificio puede quedar en una aportación muy inferior tras ayudas Next Generation y deducciones fiscales.
+Las subvenciones **no reducen el presupuesto de obra**, pero sí el desembolso final del propietario. Una rehabilitación de 200.000 € en un edificio puede quedar en una aportación muy inferior con las ayudas y deducciones fiscales que correspondan.
 
 ## Rangos orientativos (solo referencia)
 
