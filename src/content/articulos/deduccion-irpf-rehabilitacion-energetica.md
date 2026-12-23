@@ -51,7 +51,7 @@ Un propietario que invierte en mejorar la envolvente de su vivienda con un ahorr
 
 1. Recibir una subvención directa que reduce el desembolso inicial
 2. Aplicar la deducción IRPF en la declaración de la renta durante los años siguientes
-3. Beneficiarse del [IVA reducido](/articulos/iva-reducido-rehabilitacion-viviendas-madrid) en determinadas obras de rehabilitación
+3. Beneficiarse del [IVA reducido](/articulos/iva-reducido-rehabilitacion-viviendas-madrid/) en determinadas obras de rehabilitación
 
 El ahorro total puede ser muy significativo, pero requiere planificación previa y documentación rigurosa.
 
@@ -64,6 +64,6 @@ El ahorro total puede ser muy significativo, pero requiere planificación previa
 
 ## Te asesoramos en todo el proceso
 
-En Madrid Calidad Constructiva coordinamos la ejecución de obra con la documentación necesaria para subvenciones y deducciones fiscales. Consulta [ayudas y subvenciones](/ayudas-y-subvenciones) o nuestro servicio de [gestión de subvenciones](/servicios/subvenciones-rehabilitacion-madrid).
+En Madrid Calidad Constructiva coordinamos la ejecución de obra con la documentación necesaria para subvenciones y deducciones fiscales. Consulta [ayudas y subvenciones](/ayudas-y-subvenciones/) o nuestro servicio de [gestión de subvenciones](/servicios/subvenciones-rehabilitacion-madrid/).
 
-[Solicita presupuesto](/presupuestos) y te indicamos el plan de ayudas aplicable a tu caso.
+[Solicita presupuesto](/presupuestos/) y te indicamos el plan de ayudas aplicable a tu caso.

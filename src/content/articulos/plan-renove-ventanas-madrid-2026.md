@@ -45,6 +45,6 @@ Las ayudas del Plan Renove pueden cubrir un porcentaje del coste de material y m
 
 ## Cómo lo gestionamos en Madrid Calidad Constructiva
 
-Visitamos el inmueble, medimos carpinterías, proponemos soluciones técnicas y gestionamos la solicitud de ayudas si procede. Coordinamos la instalación con otras actuaciones como [SATE](/servicios/sate-madrid) o [rehabilitación de fachadas](/servicios/rehabilitacion-fachadas-madrid) para optimizar costes de obra.
+Visitamos el inmueble, medimos carpinterías, proponemos soluciones técnicas y gestionamos la solicitud de ayudas si procede. Coordinamos la instalación con otras actuaciones como [SATE](/servicios/sate-madrid/) o [rehabilitación de fachadas](/servicios/rehabilitacion-fachadas-madrid/) para optimizar costes de obra.
 
-[Solicita presupuesto](/presupuestos) o consulta nuestras [ayudas y subvenciones](/ayudas-y-subvenciones).
+[Solicita presupuesto](/presupuestos/) o consulta nuestras [ayudas y subvenciones](/ayudas-y-subvenciones/).

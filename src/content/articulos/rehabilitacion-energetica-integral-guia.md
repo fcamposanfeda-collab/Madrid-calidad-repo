@@ -19,7 +19,7 @@ Depende de cada edificio, pero suele combinar:
 - **Envolvente:** fachada (SATE o rehabilitación), cubierta, carpintería exterior
 - **Instalaciones:** calefacción, agua caliente, ventilación
 - **Eficiencia:** control de puentes térmicos y renovación de elementos singulares
-- **Gestión:** certificados, licencias y, si aplica, [subvenciones](/ayudas-y-subvenciones)
+- **Gestión:** certificados, licencias y, si aplica, [subvenciones](/ayudas-y-subvenciones/)
 
 El objetivo es reducir el consumo energético y mejorar la calificación del edificio de forma medible.
 
@@ -53,4 +53,4 @@ Definimos calendario realista en el presupuesto, coordinado con licencias y ayud
 
 ## Nuestro enfoque en Madrid Calidad
 
-Ofrecemos un **servicio integral**: diagnóstico, subvenciones, proyecto, ejecución y certificación. Conoce el detalle en [rehabilitación energética en Madrid](/servicios/rehabilitacion-energetica-madrid) o solicita [presupuesto](/presupuestos).
+Ofrecemos un **servicio integral**: diagnóstico, subvenciones, proyecto, ejecución y certificación. Conoce el detalle en [rehabilitación energética en Madrid](/servicios/rehabilitacion-energetica-madrid/) o solicita [presupuesto](/presupuestos/).

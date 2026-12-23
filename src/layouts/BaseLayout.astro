@@ -26,6 +26,8 @@ const {
   articlePublished,
   articleModified,
 } = Astro.props;
+/** El aviso solo hace falta si hay cookies de análisis (Google Analytics). Umami no las usa. */
+const hasCookieAnalytics = Boolean((import.meta.env.PUBLIC_GA_ID ?? '').trim());
 const canonicalURL = new URL(Astro.url.pathname, site.url);
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, site.url).href;
 const fontHref =
@@ -98,7 +100,7 @@ const fontHref =
       <slot />
     </main>
     <Footer />
-    <CookieConsent />
+    {hasCookieAnalytics && <CookieConsent />}
     <StickyMobileCta />
   </body>
 </html>

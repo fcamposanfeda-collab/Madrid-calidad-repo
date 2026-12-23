@@ -49,4 +49,4 @@ Son especialmente útiles para:
 
 Ambas opciones exigen **personal formado** y plan de seguridad. En Madrid Calidad Constructiva evaluamos cada fachada y recomendamos la solución más segura y económica.
 
-Más información en nuestro servicio de [trabajos verticales en Madrid](/servicios/trabajos-verticales-madrid).
+Más información en nuestro servicio de [trabajos verticales en Madrid](/servicios/trabajos-verticales-madrid/).

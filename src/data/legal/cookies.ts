@@ -21,7 +21,7 @@ export const cookiesDocument: LegalDocument = {
     {
       title: '2. Tipos de cookies utilizadas',
       paragraphs: [
-        'El sitio web madridcalidad.es puede utilizar las siguientes categorías de cookies:',
+        'Actualmente madridcalidad.es no instala cookies de análisis, de personalización ni publicitarias. Estas son las categorías que existen y cómo se aplican en este sitio:',
       ],
       subsections: [
         {
@@ -35,10 +35,8 @@ export const cookiesDocument: LegalDocument = {
           title: 'b) Cookies de análisis',
           paragraphs: [
             'Permiten cuantificar el número de usuarios y analizar la utilización que hacen los usuarios del sitio web, con la finalidad de mejorar los servicios ofrecidos.',
-            'Este sitio puede utilizar herramientas de análisis proporcionadas por Google LLC, a través de Google Analytics.',
-            'Estas cookies solo se instalarán si el usuario presta su consentimiento expreso.',
-            'Además, el sitio utiliza Umami para contar visitas de forma agregada. Esta herramienta no instala cookies en el dispositivo del usuario.',
-            'La información recogida puede implicar transferencias internacionales de datos a Estados Unidos, con las garantías adecuadas conforme al RGPD.',
+            'Este sitio no utiliza cookies de análisis en este momento. Si en el futuro se incorporan, solo se instalarán si el usuario presta su consentimiento expreso.',
+            'Para contar visitas de forma agregada, el sitio utiliza Umami. Esta herramienta no instala cookies en el dispositivo del usuario.',
           ],
         },
         {
@@ -73,8 +71,7 @@ export const cookiesDocument: LegalDocument = {
     {
       title: '5. Gestión y configuración de cookies',
       paragraphs: [
-        'El usuario puede aceptar todas las cookies, rechazarlas o configurarlas individualmente a través del panel de configuración disponible en el sitio web.',
-        'Asimismo, puede permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración del navegador: Google Chrome, Mozilla Firefox, Microsoft Edge o Safari.',
+        'El usuario puede permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración del navegador: Google Chrome, Mozilla Firefox, Microsoft Edge o Safari.',
         'La desactivación de determinadas cookies puede afectar al funcionamiento correcto del sitio web.',
       ],
     },

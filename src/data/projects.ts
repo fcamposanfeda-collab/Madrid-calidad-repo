@@ -67,7 +67,7 @@ export const projects: Project[] = [
     serviceSlug: 'impermeabilizacion-madrid',
     excerpt: 'Renovación de impermeabilización en cubierta plana comunitaria.',
     image: {
-      src: '/img/cubierta-pozuelo.jpg',
+      src: '/img/cubierta-despues.webp',
       alt: 'Cubierta plana con la lámina de impermeabilización colocada',
     },
   },
@@ -90,7 +90,7 @@ export function getProjectBySlug(slug: string): Project | undefined {
 }
 
 export function getProjectHref(slug: string): string {
-  return `/proyectos/${slug}`;
+  return `/proyectos/${slug}/`;
 }
 
 export function getProjectServiceHref(project: Project): string {

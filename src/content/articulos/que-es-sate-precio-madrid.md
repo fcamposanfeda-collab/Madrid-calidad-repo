@@ -30,7 +30,7 @@ El **precio del SATE en Madrid** depende de varios factores:
 
 Como orientación, el coste suele expresarse **por metro cuadrado de fachada** e incluye preparación, aislamiento, refuerzo y acabado. En comunidades de varias plantas, la visita técnica es imprescindible para un presupuesto cerrado.
 
-**Importante:** en muchos casos pueden aplicarse [ayudas para rehabilitación energética](/ayudas-y-subvenciones), lo que reduce de forma significativa la inversión final.
+**Importante:** en muchos casos pueden aplicarse [ayudas para rehabilitación energética](/ayudas-y-subvenciones/), lo que reduce de forma significativa la inversión final.
 
 ## Ventajas principales del SATE
 
@@ -51,4 +51,4 @@ Es especialmente recomendable cuando:
 
 ## Próximo paso
 
-Si valoras instalar SATE en tu edificio o vivienda en Madrid, solicita una [visita técnica y presupuesto](/servicios/sate-madrid) sin compromiso. En Madrid Calidad Constructiva gestionamos también la tramitación de ayudas cuando procede.
+Si valoras instalar SATE en tu edificio o vivienda en Madrid, solicita una [visita técnica y presupuesto](/servicios/sate-madrid/) sin compromiso. En Madrid Calidad Constructiva gestionamos también la tramitación de ayudas cuando procede.

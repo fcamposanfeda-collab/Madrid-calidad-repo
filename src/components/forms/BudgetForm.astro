@@ -321,7 +321,7 @@ const honeypotId = `${formId}-company`;
       <input type="checkbox" id={id('privacidad')} name="privacidad" value="si" required />
       <span>
         He leído y acepto la{' '}
-        <a href="/politica-de-privacidad" target="_blank" rel="noopener">política de privacidad</a>
+        <a href="/politica-de-privacidad/" target="_blank" rel="noopener">política de privacidad</a>
       </span>
     </label>
   </fieldset>
@@ -536,6 +536,13 @@ const honeypotId = `${formId}-company`;
     if (acuchillarPanel instanceof HTMLElement && acuchillarSi instanceof HTMLInputElement) {
       acuchillarPanel.hidden = !acuchillarSi.checked || !showReforma;
     }
+
+    // Los campos desactivados no se envían: así no viajan respuestas de otro tipo de obra.
+    form.querySelectorAll('.budget-form__section input, .budget-form__section select').forEach((field) => {
+      if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement) {
+        field.disabled = field.closest('[hidden]') !== null;
+      }
+    });
   }
 
   function initBudgetForms() {

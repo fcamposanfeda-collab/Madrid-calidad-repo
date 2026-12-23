@@ -38,7 +38,7 @@ Puede necesitar renovación de teja, impermeabilización bajo cubierta o reparac
 
 ## ¿Impermeabilizar o rehabilitar la cubierta completa?
 
-A veces basta una **reparación localizada**. En otras, conviene renovar impermeabilización y aislamiento de forma integral, especialmente si se busca [rehabilitación energética](/servicios/rehabilitacion-cubiertas-madrid).
+A veces basta una **reparación localizada**. En otras, conviene renovar impermeabilización y aislamiento de forma integral, especialmente si se busca [rehabilitación energética](/servicios/rehabilitacion-cubiertas-madrid/).
 
 ## Mantenimiento preventivo en comunidades
 
@@ -46,4 +46,4 @@ Recomendamos **inspección anual** de azoteas y limpieza de sumideros. En edific
 
 ## Presupuesto sin compromiso
 
-Contacta con nosotros para [impermeabilización en Madrid](/servicios/impermeabilizacion-madrid). Visitamos el edificio, identificamos el origen de la filtración y proponemos la solución más duradera.
+Contacta con nosotros para [impermeabilización en Madrid](/servicios/impermeabilizacion-madrid/). Visitamos el edificio, identificamos el origen de la filtración y proponemos la solución más duradera.
