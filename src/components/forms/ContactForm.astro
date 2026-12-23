@@ -22,6 +22,7 @@ const honeypotId = `${formId}-company`;
   method="post"
   action={formEndpoint || '#'}
   data-contact-form
+  data-form-name="ContactForm"
   data-form-endpoint={formEndpoint}
   data-form-configured={formConfig.isContactConfigured ? 'true' : 'false'}
   novalidate
@@ -205,7 +206,7 @@ const honeypotId = `${formId}-company`;
 
   function showStatus(form: HTMLFormElement, message: string, type: 'success' | 'error') {
     if (type === 'success') {
-      document.dispatchEvent(new CustomEvent('mcc:lead', { detail: { form: form.id || 'ContactForm' } }));
+      document.dispatchEvent(new CustomEvent('mcc:lead', { detail: { form: form.dataset.formName ?? 'ContactForm' } }));
     }
     const status = form.querySelector('[data-form-status]');
     if (!(status instanceof HTMLElement)) return;
