@@ -26,7 +26,7 @@ export const services = [
   {
     id: 'financiacion',
     title: 'Financiación',
-    href: '/ayudas-y-subvenciones',
+    href: '/ayudas-y-subvenciones/',
     ...images.servicios.financiacion,
   },
   {

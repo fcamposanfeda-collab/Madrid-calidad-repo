@@ -24,7 +24,7 @@ En España, las obras de **rehabilitación** en viviendas pueden acogerse al IVA
 - El importe de materiales no supera el **40%** del importe total de la operación
 - La actuación encaja en el concepto legal de rehabilitación (no obra nueva)
 
-Rehabilitación de fachada con [SATE](/servicios/sate-madrid), impermeabilización de cubierta o mejora de instalaciones comunitarias pueden valorarse dentro de este marco cuando el contrato y la facturación se estructuran correctamente.
+Rehabilitación de fachada con [SATE](/servicios/sate-madrid/), impermeabilización de cubierta o mejora de instalaciones comunitarias pueden valorarse dentro de este marco cuando el contrato y la facturación se estructuran correctamente.
 
 ## ¿Qué obras suelen quedar fuera del 10%?
 
@@ -35,9 +35,9 @@ Rehabilitación de fachada con [SATE](/servicios/sate-madrid), impermeabilizaci�
 
 ## Rehabilitación energética y ayudas
 
-El IVA reducido **no sustituye** a las [ayudas para rehabilitación energética](/ayudas-y-subvenciones) ni a las [subvenciones públicas](/servicios/subvenciones-rehabilitacion-madrid). Son conceptos distintos: el tipo de IVA afecta a la factura; las subvenciones reducen el coste neto de la inversión si la actuación es subvencionable.
+El IVA reducido **no sustituye** a las [ayudas para rehabilitación energética](/ayudas-y-subvenciones/) ni a las [subvenciones públicas](/servicios/subvenciones-rehabilitacion-madrid/). Son conceptos distintos: el tipo de IVA afecta a la factura; las subvenciones reducen el coste neto de la inversión si la actuación es subvencionable.
 
-En proyectos de [rehabilitación energética integral](/servicios/rehabilitacion-energetica-madrid) conviene planificar fiscalidad y ayudas desde la fase de proyecto.
+En proyectos de [rehabilitación energética integral](/servicios/rehabilitacion-energetica-madrid/) conviene planificar fiscalidad y ayudas desde la fase de proyecto.
 
 ## Cómo afecta a comunidades de propietarios
 
@@ -51,4 +51,4 @@ Así la comunidad y cada propietario pueden justificar correctamente la inversi�
 
 ## Próximo paso
 
-Si estás valorando rehabilitar tu edificio o vivienda en Madrid, [solicita presupuesto](/presupuestos) y te indicamos el alcance de la obra, la compatibilidad con ayudas y los documentos necesarios para tramitarlas.
+Si estás valorando rehabilitar tu edificio o vivienda en Madrid, [solicita presupuesto](/presupuestos/) y te indicamos el alcance de la obra, la compatibilidad con ayudas y los documentos necesarios para tramitarlas.

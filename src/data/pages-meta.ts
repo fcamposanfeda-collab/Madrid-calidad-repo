@@ -15,7 +15,7 @@ export const pagesMeta = {
       'Guías prácticas sobre rehabilitación energética, SATE, subvenciones, reformas integrales, fachadas y cubiertas en Madrid. Consejos de expertos.',
   },
   '/contacto': {
-    title: 'Contacto Madrid Calidad Constructiva | Madrid Calidad Constructiva',
+    title: 'Contacto | Madrid Calidad Constructiva',
     description:
       'Ponte en contacto con Madrid Calidad Constructiva para asesoría personalizada y servicios de construcción premium en Madrid.',
   },

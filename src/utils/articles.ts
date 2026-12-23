@@ -8,7 +8,7 @@ export async function getPublishedArticles(): Promise<Articulo[]> {
 }
 
 export function getArticleHref(slug: string): string {
-  return `/articulos/${slug}`;
+  return `/articulos/${slug}/`;
 }
 
 export function formatArticleDate(date: Date): string {

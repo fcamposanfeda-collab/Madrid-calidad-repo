@@ -39,4 +39,4 @@ En determinadas actuaciones, además del certificado energético, pueden generar
 
 Recomendamos emitir certificado **antes** de la rehabilitación para justificar la situación inicial y **después** para acreditar el ahorro conseguido ante administraciones y compradores.
 
-Solicita nuestro servicio de [certificados energéticos en Madrid](/servicios/certificados-energeticos-madrid).
+Solicita nuestro servicio de [certificados energéticos en Madrid](/servicios/certificados-energeticos-madrid/).

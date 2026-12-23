@@ -43,12 +43,12 @@ Si el piso tiene ventanas antiguas, escasa ventilación o instalación eléctric
 
 - Sustituir carpintería exterior con mayor aislamiento
 - Mejorar el sistema de climatización
-- Preparar la vivienda para un [certificado energético](/servicios/certificados-energeticos-madrid) más favorable
+- Preparar la vivienda para un [certificado energético](/servicios/certificados-energeticos-madrid/) más favorable
 
-En edificios con actuaciones comunitarias, puede combinarse con [rehabilitación energética del edificio](/servicios/rehabilitacion-energetica-madrid).
+En edificios con actuaciones comunitarias, puede combinarse con [rehabilitación energética del edificio](/servicios/rehabilitacion-energetica-madrid/).
 
 ## Cómo pedir presupuesto en Madrid
 
-Para un presupuesto fiable necesitamos visitar el piso, conocer el estado de instalaciones y definir calidades. Puedes [solicitar presupuesto online](/presupuestos) indicando metros, municipio y tipo de reforma; te contactamos para concretar la visita.
+Para un presupuesto fiable necesitamos visitar el piso, conocer el estado de instalaciones y definir calidades. Puedes [solicitar presupuesto online](/presupuestos/) indicando metros, municipio y tipo de reforma; te contactamos para concretar la visita.
 
 **Consejo:** compara presupuestos con el mismo alcance (partidas, marcas, plazos y garantías), no solo el importe final.

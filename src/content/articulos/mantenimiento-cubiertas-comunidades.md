@@ -22,7 +22,7 @@ Las filtraciones por cubierta son una de las causas principales de:
 - Conflictos entre vecinos por origen de las filtraciones
 - Bajada del valor de los pisos afectados
 
-Una revisión anual cuesta una fracción de una [rehabilitación integral de cubierta](/servicios/rehabilitacion-cubiertas-madrid).
+Una revisión anual cuesta una fracción de una [rehabilitación integral de cubierta](/servicios/rehabilitacion-cubiertas-madrid/).
 
 ## Inspección preventiva: qué revisar
 
@@ -47,7 +47,7 @@ Una revisión anual cuesta una fracción de una [rehabilitación integral de cub
 - Cubierta con más de 20–25 años sin intervención integral
 - Informe ITE desfavorable en el apartado de cubierta
 
-En estos casos conviene un diagnóstico técnico y valorar [impermeabilización](/servicios/impermeabilizacion-madrid) o rehabilitación completa.
+En estos casos conviene un diagnóstico técnico y valorar [impermeabilización](/servicios/impermeabilizacion-madrid/) o rehabilitación completa.
 
 ## Mantenimiento vs rehabilitación
 
@@ -61,10 +61,10 @@ Cuando la cubierta entra en un plan de rehabilitación energética del edificio,
 
 ## Trabajos en altura sin molestias
 
-Para revisiones y reparaciones menores utilizamos [trabajos verticales](/servicios/trabajos-verticales-madrid) cuando es más ágil que montar un andamio completo, reduciendo costes y tiempos en edificios de altura.
+Para revisiones y reparaciones menores utilizamos [trabajos verticales](/servicios/trabajos-verticales-madrid/) cuando es más ágil que montar un andamio completo, reduciendo costes y tiempos en edificios de altura.
 
 ## Solicita una revisión
 
 En Madrid Calidad Constructiva realizamos inspecciones técnicas de cubierta y proponemos un plan de mantenimiento o rehabilitación según el estado real del edificio.
 
-[Contacta con nosotros](/contacto) o visita [comunidades de propietarios](/comunidades-de-propietarios).
+[Contacta con nosotros](/contacto/) o visita [comunidades de propietarios](/comunidades-de-propietarios/).

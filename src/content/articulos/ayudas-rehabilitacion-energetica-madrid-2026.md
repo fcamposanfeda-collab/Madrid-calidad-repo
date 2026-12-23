@@ -27,7 +27,7 @@ Incluyen actuaciones como aislamiento, sustitución de ventanas, mejora de insta
 
 ### Deducciones en el IRPF
 
-En determinadas obras de mejora energética, los propietarios pueden beneficiarse de **deducciones fiscales**. En viviendas cuentan las obras realizadas hasta el **31 de diciembre de 2026**; en edificios de uso residencial, hasta el **31 de diciembre de 2027**. Más detalles en la [guía de la deducción en el IRPF](/articulos/deduccion-irpf-rehabilitacion-energetica).
+En determinadas obras de mejora energética, los propietarios pueden beneficiarse de **deducciones fiscales**. En viviendas cuentan las obras realizadas hasta el **31 de diciembre de 2026**; en edificios de uso residencial, hasta el **31 de diciembre de 2027**. Más detalles en la [guía de la deducción en el IRPF](/articulos/deduccion-irpf-rehabilitacion-energetica/).
 
 ## ¿Quién puede solicitarlas?
 
@@ -49,4 +49,4 @@ Cada convocatoria define requisitos técnicos, plazos y documentación. Es habit
 
 Gestionamos la identificación de convocatorias aplicables, la preparación de documentación y la coordinación con la ejecución de obra para cumplir requisitos y plazos.
 
-Consulta nuestra página de [ayudas y subvenciones](/ayudas-y-subvenciones) o el servicio de [gestión de subvenciones](/servicios/subvenciones-rehabilitacion-madrid).
+Consulta nuestra página de [ayudas y subvenciones](/ayudas-y-subvenciones/) o el servicio de [gestión de subvenciones](/servicios/subvenciones-rehabilitacion-madrid/).

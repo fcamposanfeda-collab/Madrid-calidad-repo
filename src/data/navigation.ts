@@ -43,8 +43,8 @@ const serviciosLinks: NavLink[] = [
   { label: 'Carpintería', href: getServiceHref('carpinteria-madrid') },
   { label: 'Certificados energéticos', href: getServiceHref('certificados-energeticos-madrid') },
   { label: 'Subvenciones', href: getServiceHref('subvenciones-rehabilitacion-madrid') },
-  { label: 'Ayudas y subvenciones', href: '/ayudas-y-subvenciones' },
-  { label: 'Comunidades de propietarios', href: '/comunidades-de-propietarios' },
+  { label: 'Ayudas y subvenciones', href: '/ayudas-y-subvenciones/' },
+  { label: 'Comunidades de propietarios', href: '/comunidades-de-propietarios/' },
 ];
 
 export const mainNav: NavItem[] = [
@@ -69,23 +69,23 @@ export const mainNav: NavItem[] = [
       { title: 'Gestión y ayudas', links: serviciosLinks.slice(5) },
     ],
   },
-  { type: 'link', label: 'Proyectos', href: '/proyectos' },
-  { type: 'link', label: 'Blog', href: '/articulos' },
-  { type: 'link', label: 'Nosotros', href: '/nosotros' },
-  { type: 'link', label: 'Presupuestos', href: '/presupuestos' },
+  { type: 'link', label: 'Proyectos', href: '/proyectos/' },
+  { type: 'link', label: 'Blog', href: '/articulos/' },
+  { type: 'link', label: 'Nosotros', href: '/nosotros/' },
+  { type: 'link', label: 'Presupuestos', href: '/presupuestos/' },
 ];
 
 /** Enlaces planos para footer */
 export const footerServiceLinks: NavLink[] = [
   ...rehabLinks.slice(0, 4),
   ...reformasLinks.slice(0, 3),
-  { label: 'Ver todos los servicios', href: '/servicios' },
+  { label: 'Ver todos los servicios', href: '/servicios/' },
 ];
 
 export const legalNav = [
-  { label: 'Términos y condiciones', href: '/terminos-y-condiciones' },
-  { label: 'Política de privacidad', href: '/politica-de-privacidad' },
-  { label: 'Política de cookies', href: '/politica-de-cookies' },
+  { label: 'Términos y condiciones', href: '/terminos-y-condiciones/' },
+  { label: 'Política de privacidad', href: '/politica-de-privacidad/' },
+  { label: 'Política de cookies', href: '/politica-de-cookies/' },
 ] as const;
 
 export type LegalNavItem = (typeof legalNav)[number];

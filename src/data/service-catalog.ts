@@ -134,5 +134,5 @@ export const catalogExtraLandings: ServiceLanding[] = [
 
 export const catalogLinks = catalogExtraLandings.map((s) => ({
   label: s.navLabel,
-  href: `/servicios/${s.slug}`,
+  href: `/servicios/${s.slug}/`,
 }));

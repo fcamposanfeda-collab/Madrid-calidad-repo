@@ -46,8 +46,8 @@ Según el alcance de la actuación, puede ser necesaria **licencia de obra** o c
 
 ## 5. Ejecución y seguimiento
 
-Una obra bien planificada por fases reduce molestias. Coordinamos accesos, andamio o [trabajos verticales](/servicios/trabajos-verticales-madrid) y comunicación con la junta.
+Una obra bien planificada por fases reduce molestias. Coordinamos accesos, andamio o [trabajos verticales](/servicios/trabajos-verticales-madrid/) y comunicación con la junta.
 
 ## Solicita asesoramiento
 
-En [Madrid Calidad Constructiva](/comunidades-de-propietarios) trabajamos con presidentes de comunidad y administradores de fincas en toda la Comunidad de Madrid.
+En [Madrid Calidad Constructiva](/comunidades-de-propietarios/) trabajamos con presidentes de comunidad y administradores de fincas en toda la Comunidad de Madrid.

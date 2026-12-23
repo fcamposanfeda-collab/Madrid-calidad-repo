@@ -16,7 +16,7 @@ const { articles, title = 'Artículos relacionados', showAllLink = true } = Astr
   <div class="container">
     <div class="related-articles__header">
       <h2 id="related-articles-title" class="related-articles__title">{title}</h2>
-      {showAllLink && <Button href="/articulos" variant="outline">Ver todos</Button>}
+      {showAllLink && <Button href="/articulos/" variant="outline">Ver todos</Button>}
     </div>
     <div class="related-articles__grid">
       {articles.map((article) => <ArticleCard article={article} />)}

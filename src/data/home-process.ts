@@ -3,7 +3,7 @@ export const homeProcessIntro = {
   title: 'Proceso de trabajo',
   subtitle: 'Una ruta clara desde el primer contacto hasta la entrega de tu proyecto.',
   ctaLabel: 'Ver proceso completo',
-  ctaHref: '/como-lo-hacemos',
+  ctaHref: '/como-lo-hacemos/',
 } as const;
 
 export const homeProcessSteps = [

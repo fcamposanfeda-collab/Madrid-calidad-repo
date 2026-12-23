@@ -453,5 +453,5 @@ export function getServiceBySlug(slug: string): ServiceLanding | undefined {
 }
 
 export function getServiceHref(slug: string): string {
-  return `/servicios/${slug}`;
+  return `/servicios/${slug}/`;
 }

@@ -15,9 +15,9 @@ const href = serviceSlug ? getServiceHref(serviceSlug) : null;
     <h2>¿Necesitas presupuesto para tu proyecto en Madrid?</h2>
     <p>Solicita una valoración sin compromiso. Te asesoramos y gestionamos ayudas si procede.</p>
     <div class="article-cta__actions">
-      <Button href="/presupuestos" variant="primary">Solicitar presupuesto</Button>
+      <Button href="/presupuestos/" variant="primary">Solicitar presupuesto</Button>
       {href && <Button href={href} variant="outline">Ver servicio relacionado</Button>}
-      {!href && <Button href="/contacto" variant="outline">Contactar</Button>}
+      {!href && <Button href="/contacto/" variant="outline">Contactar</Button>}
     </div>
   </div>
 </aside>

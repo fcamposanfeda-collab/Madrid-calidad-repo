@@ -51,6 +51,6 @@ Aprovechar la intervención obligatoria para **mejorar el aislamiento** (SATE, c
 
 ## Cómo te ayudamos
 
-En Madrid Calidad Constructiva trabajamos con comunidades de propietarios en Madrid en proyectos de [rehabilitación de fachadas](/servicios/rehabilitacion-fachadas-madrid), [cubiertas](/servicios/rehabilitacion-cubiertas-madrid) e [impermeabilización](/servicios/impermeabilizacion-madrid), integrando requisitos ITE y mejoras energéticas.
+En Madrid Calidad Constructiva trabajamos con comunidades de propietarios en Madrid en proyectos de [rehabilitación de fachadas](/servicios/rehabilitacion-fachadas-madrid/), [cubiertas](/servicios/rehabilitacion-cubiertas-madrid/) e [impermeabilización](/servicios/impermeabilizacion-madrid/), integrando requisitos ITE y mejoras energéticas.
 
-Consulta también nuestra página de [comunidades de propietarios](/comunidades-de-propietarios) o [pide presupuesto](/presupuestos).
+Consulta también nuestra página de [comunidades de propietarios](/comunidades-de-propietarios/) o [pide presupuesto](/presupuestos/).

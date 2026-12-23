@@ -54,4 +54,4 @@ Tras la finalización, se aportan facturas, certificados finales y documentació
 
 ## Te acompañamos en todo el proceso
 
-En Madrid Calidad ejecutamos la obra y gestionamos la tramitación de ayudas. Consulta [subvenciones para rehabilitación](/servicios/subvenciones-rehabilitacion-madrid) y [ayudas y subvenciones](/ayudas-y-subvenciones).
+En Madrid Calidad ejecutamos la obra y gestionamos la tramitación de ayudas. Consulta [subvenciones para rehabilitación](/servicios/subvenciones-rehabilitacion-madrid/) y [ayudas y subvenciones](/ayudas-y-subvenciones/).

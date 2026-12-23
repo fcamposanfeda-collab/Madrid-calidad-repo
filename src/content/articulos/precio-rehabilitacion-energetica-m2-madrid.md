@@ -60,4 +60,4 @@ En Madrid Calidad Constructiva emitimos **presupuesto cerrado por partidas** tra
 - Identificación de subvenciones aplicables
 - Calendario de obra y garantías por escrito
 
-Consulta el [servicio de rehabilitación energética](/servicios/rehabilitacion-energetica-madrid) o [pide presupuesto online](/presupuestos).
+Consulta el [servicio de rehabilitación energética](/servicios/rehabilitacion-energetica-madrid/) o [pide presupuesto online](/presupuestos/).

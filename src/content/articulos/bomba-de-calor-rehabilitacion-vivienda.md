@@ -19,7 +19,7 @@ Cuando ya se está interviniendo en un piso o edificio, es el momento ideal para
 
 - Sustituir calderas viejas de gasóleo o gas con baja eficiencia
 - Redimensionar la instalación según el nuevo aislamiento de la envolvente
-- Integrar la climatización con [ventanas eficientes](/articulos/plan-renove-ventanas-madrid-2026) y [SATE](/servicios/sate-madrid)
+- Integrar la climatización con [ventanas eficientes](/articulos/plan-renove-ventanas-madrid-2026/) y [SATE](/servicios/sate-madrid/)
 - Acceder a ayudas que subvencionan instalaciones renovables junto con la envolvente
 
 Un edificio mal aislado obliga a sobredimensionar la bomba de calor. Por eso conviene planificar **envolvente e instalaciones a la vez**.
@@ -55,10 +55,10 @@ Las bombas de calor pueden acogerse a:
 - Deducciones IRPF por mejora energética en vivienda habitual
 - Combinación con actuaciones en envolvente para maximizar el porcentaje de subvención
 
-Revisa también nuestra guía de [ayudas rehabilitación energética Madrid 2026](/articulos/ayudas-rehabilitacion-energetica-madrid-2026).
+Revisa también nuestra guía de [ayudas rehabilitación energética Madrid 2026](/articulos/ayudas-rehabilitacion-energetica-madrid-2026/).
 
 ## Nuestro enfoque
 
-En Madrid Calidad Constructiva integramos la instalación de climatización en el proyecto global de [rehabilitación energética](/servicios/rehabilitacion-energetica-madrid). Un solo equipo coordina obra civil, aislamiento y puesta en marcha.
+En Madrid Calidad Constructiva integramos la instalación de climatización en el proyecto global de [rehabilitación energética](/servicios/rehabilitacion-energetica-madrid/). Un solo equipo coordina obra civil, aislamiento y puesta en marcha.
 
-[Contacta con nosotros](/contacto) o [solicita presupuesto](/presupuestos).
+[Contacta con nosotros](/contacto/) o [solicita presupuesto](/presupuestos/).
