@@ -36,7 +36,7 @@ export const cookiesDocument: LegalDocument = {
           paragraphs: [
             'Permiten cuantificar el número de usuarios y analizar la utilización que hacen los usuarios del sitio web, con la finalidad de mejorar los servicios ofrecidos.',
             'Este sitio no utiliza cookies de análisis en este momento. Si en el futuro se incorporan, solo se instalarán si el usuario presta su consentimiento expreso.',
-            'Para contar visitas de forma agregada, el sitio utiliza Umami. Esta herramienta no instala cookies en el dispositivo del usuario.',
+            'Para contar de forma agregada las visitas, los clics en los enlaces de contacto y los formularios enviados, el sitio utiliza Umami. Esta herramienta no instala cookies en el dispositivo del usuario.',
           ],
         },
         {

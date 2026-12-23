@@ -40,6 +40,7 @@ const serviceOptions = [
   method="post"
   action={formEndpoint || '#'}
   data-contact-form
+  data-form-name="QuoteForm"
   data-form-endpoint={formEndpoint}
   data-form-configured={formConfig.isConfigured ? 'true' : 'false'}
   novalidate
@@ -338,7 +339,7 @@ const serviceOptions = [
 
   function showStatus(form: HTMLFormElement, message: string, type: 'success' | 'error') {
     if (type === 'success') {
-      document.dispatchEvent(new CustomEvent('mcc:lead', { detail: { form: form.id || 'QuoteForm' } }));
+      document.dispatchEvent(new CustomEvent('mcc:lead', { detail: { form: form.dataset.formName ?? 'QuoteForm' } }));
     }
     const status = form.querySelector('[data-form-status]');
     if (!(status instanceof HTMLElement)) return;

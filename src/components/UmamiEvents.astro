@@ -1,0 +1,38 @@
+---
+/** Acciones de contacto en Umami: WhatsApp, teléfono, correo y formularios enviados. */
+---
+
+<script>
+  type UmamiWindow = Window & {
+    umami?: { track: (name: string) => void };
+    mccUmamiReady?: boolean;
+  };
+
+  /** El script de Umami puede faltar (bloqueadores de anuncios): la web debe seguir igual. */
+  function track(name: string) {
+    (window as UmamiWindow).umami?.track(name);
+  }
+
+  function contactEventName(href: string) {
+    if (href.startsWith('tel:')) return 'Clic en llamar';
+    if (href.startsWith('mailto:')) return 'Clic en correo';
+    if (href.includes('wa.me/')) return 'Clic en WhatsApp';
+    return null;
+  }
+
+  const w = window as UmamiWindow;
+  if (!w.mccUmamiReady) {
+    w.mccUmamiReady = true;
+
+    document.addEventListener('click', (event) => {
+      const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      const name = link && contactEventName(link.getAttribute('href') ?? '');
+      if (name) track(name);
+    });
+
+    document.addEventListener('mcc:lead', (event) => {
+      const form = (event as CustomEvent<{ form?: string }>).detail?.form;
+      track(form === 'ContactForm' ? 'Formulario de contacto enviado' : 'Formulario de presupuesto enviado');
+    });
+  }
+</script>
